@@ -1,0 +1,11 @@
+services:
+  notes:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - notes-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  notes-data:
