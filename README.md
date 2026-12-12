@@ -2,7 +2,7 @@
 
 A full-stack notes manager built for the SuDu AI Intern Full Stack Web Developer pre-task. Users can **create, view, edit, search and delete** text notes (title + content). Notes are stored in a SQLite database behind a RESTful Express API, with a responsive Vue 3 frontend.
 
-**Live demo:** _LIVE_URL_
+**Live demo:** https://notebox-sudu.onrender.com (free tier: the first load after it has been idle can take about 30 seconds)
 
 ![Notebox desktop screenshot](docs/screenshot.png)
 
